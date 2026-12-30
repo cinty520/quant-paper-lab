@@ -1,17 +1,17 @@
 {
   "BTC-USD_1d": {
     "source": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400",
-    "fetched_at_utc": "2026-12-29T07:39:08Z",
-    "rows": 4180,
+    "fetched_at_utc": "2026-12-30T07:13:33Z",
+    "rows": 4181,
     "first_bar": "2015-07-20 00:00:00+00:00",
-    "last_bar": "2026-12-28 00:00:00+00:00"
+    "last_bar": "2026-12-29 00:00:00+00:00"
   },
   "ETH-USD_1d": {
     "source": "https://api.exchange.coinbase.com/products/ETH-USD/candles?granularity=86400",
-    "fetched_at_utc": "2026-12-29T07:39:08Z",
-    "rows": 3875,
+    "fetched_at_utc": "2026-12-30T07:13:33Z",
+    "rows": 3876,
     "first_bar": "2016-05-18 00:00:00+00:00",
-    "last_bar": "2026-12-28 00:00:00+00:00"
+    "last_bar": "2026-12-29 00:00:00+00:00"
   },
   "BTC-USD_1h": {
     "source": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=3600",

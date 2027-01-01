@@ -1,1 +1,2 @@
 id,date,asset,side,qty,close,fill_price,notional,fee,cash_after
+2026-12-31|ETH-USD,2026-12-31,ETH-USD,BUY,3.1285612999883012,1597.38,1598.17869,5000.0,30.0,4970.0
